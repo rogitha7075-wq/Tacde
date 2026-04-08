@@ -1,0 +1,6 @@
+source,target,relation
+Person_A,Company_X,owns
+Company_X,Company_Y,trades
+Company_Y,Person_B,owned_by
+Person_B,Company_Z,owns
+Company_Z,Company_X,trades
